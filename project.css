@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 20px;
+}
+input, button {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+button {
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.leave {
+    background: red;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 5px;
+}
+@media (max-width:600px) {
+    table {
+        font-size: 12px;
+    }
+}
